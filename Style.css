@@ -1,7 +1,6 @@
 *{
 margin: 0;
 padding: 0;
-box-sizing: border-box;
 }
 
 body {
@@ -48,7 +47,6 @@ margin-bottom: 12px;
 .gauche ul {
 padding-left: 20px;
 font-size: 13px;
-line-height: 1.5;
 }
 
 /* Colonne droite */

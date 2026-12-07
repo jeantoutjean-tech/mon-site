@@ -1,0 +1,106 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #ddd;
+}
+
+.cv {
+width: 800px;
+min-height: 1100px;
+margin: 10px auto;
+background: white;
+display: flex;
+}
+
+/* Colonne gauche */
+
+.gauche {
+width: 32%;
+background: #d7eafa;
+padding: 25px;
+}
+
+.photo {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+display: flex;
+margin: 10px auto 30px;
+object-fit: cover;
+}
+
+.gauche h3 {
+color: #526b80;
+margin-top: 30px;
+margin-bottom: 15px;
+}
+
+.gauche p {
+font-size: 13px;
+margin-bottom: 12px;
+}
+
+.gauche ul {
+padding-left: 20px;
+font-size: 13px;
+line-height: 1.5;
+}
+
+/* Colonne droite */
+
+.droite {
+width: 68%;
+padding: 35px;
+}
+
+.droite h1 {
+font-size: 23px;
+margin-bottom: 10px;
+}
+
+.droite h2 {
+color: #d5a05e;
+font-size: 18px;
+margin-top: 30px;
+margin-bottom: 15px;
+}
+
+.droite h3 {
+font-size: 14px;
+margin-top: 12px;
+}
+
+.droite p {
+font-size: 13px;
+line-height: 1.5;
+margin-bottom: 10px;
+}
+
+.droite ul {
+padding-left: 20px;
+font-size: 13px;
+line-height: 1.5;
+margin-top: 14px;
+}
+
+/* Adaptation téléphone */
+
+@media screen and (max-width: 600px) {
+
+.cv {
+    width: 100%;
+    flex-direction: column;
+    margin: 0;
+}
+
+.gauche,
+.droite {
+    width: 100%;
+}
+
+}
